@@ -17,4 +17,13 @@ Jenkins polls GitHub every minute and runs the pipeline on new commits.
 Note: running as root with the Docker socket is for local learning only.
 
 ## Screenshots
-Add your images to a `screenshots/` folder and link them here.
+### Pipeline stages
+![Pipeline](screenshots/1-pipeline.png)
+### Console output
+![Console](screenshots/2-console.png)
+### App version 1
+![Version 1](screenshots/3-app-v1.png)
+### Automatic trigger
+![Auto trigger](screenshots/4-auto-trigger.png)
+### App version 2
+![Version 2](screenshots/5-app-v2.png)
