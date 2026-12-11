@@ -1,6 +1,6 @@
 const http = require('http');
 
-const message = () => 'Hello from Jenkins CI/CD! Version 1';
+const message = () => 'Hello from Jenkins CI/CD! Version 2';
 
 if (require.main === module) {
   http.createServer((req, res) => res.end(message()))
